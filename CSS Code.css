@@ -1,0 +1,176 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: 'DM Sans', Georgia, sans-serif; background-color: #faf8f5; color: #1a1814; line-height: 1.7; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* NAVBAR */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      height: 64px; display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5%; background-color: #faf8f5; border-bottom: 1px solid #e2ddd6;
+    }
+    .nav-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem; font-weight: 600; }
+    .nav-links { display: flex; gap: 2rem; }
+    .nav-links a { font-size: 0.8rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: #4a4540; }
+    .nav-links a:hover { color: #b5844a; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center;
+      padding: 100px 5% 60px; background-color: #1a1814;
+      position: relative; overflow: hidden;
+    }
+    .hero-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; position: relative; z-index: 2; gap: 3rem; }
+    .hero-text { max-width: 600px; }
+    .hero-photo { flex-shrink: 0; }
+    .hero-photo img {
+      width: 240px;
+      height: 300px;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 4px;
+      border: 2px solid rgba(181, 132, 74, 0.4);
+      display: block;
+    }
+    .small-label { font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.22em; color: #b5844a; margin-bottom: 1.5rem; display: block; }
+    .hero-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 6rem; font-weight: 400; line-height: 1; color: #faf8f5; margin-bottom: 1.75rem; }
+    .hero-name em { font-style: italic; color: #b5844a; }
+    .tagline { font-size: 0.95rem; color: rgba(250,248,245,0.65); margin-bottom: 0.3rem; }
+    .tagline2 { font-size: 0.85rem; font-weight: 300; color: rgba(250,248,245,0.42); margin-bottom: 2rem; }
+    .gold-line { width: 55px; height: 2px; background-color: #b5844a; margin-bottom: 1.5rem; }
+    .contact-info { display: flex; flex-wrap: wrap; gap: 0.4rem 0.7rem; font-size: 0.78rem; color: rgba(250,248,245,0.45); }
+    .contact-info a { color: rgba(250,248,245,0.6); }
+    .contact-info a:hover { color: #b5844a; }
+    .sep { color: #b5844a; opacity: 0.5; }
+    .big-letters {
+      position: absolute; right: 3%; bottom: -3%;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18rem; font-weight: 600; font-style: italic;
+      color: rgba(255,255,255,0.03); line-height: 1;
+      pointer-events: none; user-select: none;
+    }
+
+    /* SECTIONS */
+    .section { padding: 90px 5%; }
+    .white-bg { background-color: #faf8f5; }
+    .grey-bg  { background-color: #f4f1ec; }
+
+    .label-text {
+      font-size: 0.68rem; font-weight: 500; text-transform: uppercase;
+      letter-spacing: 0.22em; color: #b5844a; margin-bottom: 0.75rem; display: block;
+    }
+    .section h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.8rem; font-weight: 400; font-style: italic;
+      color: #1a1814; margin-bottom: 2.5rem;
+    }
+
+    /* SUMMARY */
+    .summary-wrap {
+      max-width: 860px; padding-left: 1.75rem;
+      border-left: 2px solid #b5844a;
+      display: flex; flex-direction: column; gap: 1.2rem;
+    }
+    .summary-wrap p { font-size: 1.05rem; color: #4a4540; line-height: 1.95; }
+    .summary-highlight { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.4rem; }
+    .highlight-tag {
+      font-size: 0.8rem; font-weight: 500; color: #b5844a;
+      background-color: #f4f1ec; border: 1px solid #e8d5bb;
+      padding: 0.3rem 0.9rem; border-radius: 20px;
+    }
+
+    /* EXPERIENCE CARDS */
+    .cards-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .card {
+      background-color: #ffffff; border: 1px solid #e2ddd6;
+      border-radius: 10px; padding: 1.75rem;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+      position: relative; overflow: hidden;
+    }
+    .card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 3px; height: 0; background-color: #b5844a; transition: height 0.3s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-color: #e8d5bb; transition: 0.3s; }
+    .card:hover::before { height: 100%; }
+
+    .card-header { padding-bottom: 1rem; margin-bottom: 1.1rem; border-bottom: 1px solid #e2ddd6; }
+    .card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.25rem; font-weight: 600; color: #1a1814; margin-bottom: 0.3rem; }
+    .org-name { display: block; font-size: 0.85rem; font-weight: 500; color: #b5844a; margin-bottom: 0.5rem; }
+    .date-badge { display: inline-block; font-size: 0.7rem; color: #8c877f; background-color: #f4f1ec; padding: 0.15rem 0.6rem; border-radius: 20px; }
+
+    .card ul { display: flex; flex-direction: column; gap: 0.6rem; }
+    .card ul li { font-size: 0.87rem; color: #4a4540; line-height: 1.6; padding-left: 1.1rem; position: relative; }
+    .card ul li::before { content: '•'; position: absolute; left: 0; color: #b5844a; font-size: 0.9rem; top: 0; }
+
+    /* EDUCATION */
+    .edu-list { display: flex; flex-direction: column; gap: 0; }
+    .edu-row {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      padding: 1.75rem 1rem; gap: 2rem; border-radius: 10px;
+      transition: background-color 0.3s;
+    }
+    .edu-row:hover { background-color: #ffffff; }
+    .edu-divider { border: none; border-top: 1px solid #e2ddd6; margin: 0 1rem; }
+
+    .edu-left { flex: 1; }
+    .edu-left h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem; font-weight: 600; color: #1a1814; margin-bottom: 0.3rem; }
+    .school { font-size: 0.87rem; color: #4a4540; margin-bottom: 0.15rem; }
+    .stream { font-size: 0.78rem; color: #8c877f; font-style: italic; }
+
+    .edu-right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; flex-shrink: 0; }
+    .year { font-size: 0.85rem; color: #8c877f; font-weight: 500; white-space: nowrap; }
+    .current-tag {
+      background-color: #b5844a; color: #fff;
+      font-size: 0.66rem; font-weight: 500; text-transform: uppercase;
+      letter-spacing: 0.1em; padding: 0.15rem 0.6rem; border-radius: 20px;
+    }
+
+    /* SKILLS */
+    .skills-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 1.5rem; }
+    .skill-box {
+      background-color: #ffffff; border: 1px solid #e2ddd6;
+      border-radius: 10px; padding: 1.75rem 1.5rem;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    }
+    .skill-box:hover { transform: translateY(-3px); box-shadow: 0 8px 26px rgba(0,0,0,0.1); transition: 0.3s; }
+    .dark-box { background-color: #1a1814; border-color: #1a1814; }
+
+    .skill-title { font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.15em; color: #b5844a; margin-bottom: 1.1rem; display: block; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tags li {
+      font-size: 0.78rem; color: #4a4540; background-color: #f4f1ec;
+      border: 1px solid #e2ddd6; padding: 0.3rem 0.75rem; border-radius: 20px; line-height: 1.4;
+    }
+    .tags li:hover { background-color: #b5844a; color: #fff; border-color: #b5844a; transition: 0.2s; }
+
+    .dancer-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem; font-weight: 600; font-style: italic; color: #faf8f5; margin-bottom: 0.75rem; line-height: 1.3; }
+    .dancer-desc { font-size: 0.78rem; color: rgba(250,248,245,0.55); line-height: 1.8; }
+
+    /* FOOTER */
+    footer { background-color: #1a1814; padding: 50px 5% 35px; text-align: center; }
+    .footer-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.6rem; font-weight: 300; font-style: italic; color: #faf8f5; margin-bottom: 0.4rem; }
+    .footer-sub { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(250,248,245,0.35); margin-bottom: 1.75rem; }
+    .footer-line { width: 36px; height: 1px; background-color: #b5844a; margin: 0 auto 1.25rem; }
+    .footer-copy { font-size: 0.7rem; color: rgba(250,248,245,0.2); }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .cards-row { grid-template-columns: 1fr; }
+      .skills-row { grid-template-columns: 1fr 1fr; }
+      .hero-name { font-size: 4.5rem; }
+      .hero-photo img { width: 180px; height: 220px; }
+    }
+    @media (max-width: 600px) {
+      .hero-name { font-size: 3.2rem; }
+      .hero-inner { flex-direction: column-reverse; align-items: flex-start; gap: 2rem; }
+      .hero-photo img { width: 130px; height: 160px; }
+      .nav-links { gap: 1rem; }
+      .nav-links a { font-size: 0.68rem; }
+      .section { padding: 65px 5%; }
+      .edu-row { flex-direction: column; gap: 0.5rem; }
+      .edu-right { flex-direction: row; align-items: center; }
+      .skills-row { grid-template-columns: 1fr 1fr; }
+      .big-letters { display: none; }
+    }
